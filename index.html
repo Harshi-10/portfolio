@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">YourName</a>
+
+      <!-- Mobile menu toggle (CSS-only) -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" />
+      <label for="nav-toggle" class="hamburger" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero / Home -->
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1 class="headline">Hi, I’m Harshitha — Frontend Developer</h1>
+        <p class="subhead">
+          I build clean, accessible websites with modern HTML and CSS. I care about performance,
+          responsive design, and great UX.
+        </p>
+        <a href="#contact" class="btn primary">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <div class="container about-inner">
+      <h2>About</h2>
+      <p>
+        I’m a web developer focused on creating responsive, user-friendly interfaces. I love
+        turning ideas into polished experiences with semantic HTML and scalable CSS.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="skills">
+    <div class="container skills-inner">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <article class="skill-card">
+          <h3>HTML5</h3>
+          <p>Semantic structure, accessibility-first markup.</p>
+        </article>
+        <article class="skill-card">
+          <h3>CSS</h3>
+          <p>Flexbox, Grid, animations, BEM-style organization.</p>
+        </article>
+        <article class="skill-card">
+          <h3>Responsive Design</h3>
+          <p>Mobile-first layouts, fluid typography, breakpoints.</p>
+        </article>
+        <article class="skill-card">
+          <h3>Accessibility</h3>
+          <p>Focusable controls, ARIA basics, color contrast.</p>
+        </article>
+        <article class="skill-card">
+          <h3>Performance</h3>
+          <p>Lightweight CSS, optimized assets, minimal layout shift.</p>
+        </article>
+        <article class="skill-card">
+          <h3>Version Control</h3>
+          <p>Git, branching strategy, clean commits.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <div class="container contact-inner">
+      <h2>Contact</h2>
+      <p>Want to collaborate or say hi? Reach me via any of the links below.</p>
+      <ul class="social-list">
+        <li><a href="https://github.com/Harshi-10" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/vadlakunta-harshitha" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:harshithavadlakunta@email.com">Email</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> YourName. All rights reserved.</p>
+      <ul class="footer-social">
+        <li><a href="https://github.com/Harshi-10" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/vadlakunta-harshitha" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mail to:harshithavadlakunta@gmail.com">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Optional: No JS needed; set year with HTML or manually -->
+  <!-- If you prefer static year, replace span#year with the current year -->
+  <script>
+    // Non-essential convenience: update year. Remove if avoiding JS entirely.
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
